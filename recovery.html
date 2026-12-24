@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallet Recovery — MyWalletTracker</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="recovery-container">
+        <div class="recovery-card" id="recovery-card">
+            <div class="recovery-header">
+                <div class="recovery-avatar" id="recovery-avatar">🔐</div>
+                <h1 class="recovery-title" id="recovery-title">Wallet Recovery</h1>
+                <p style="color: var(--text-muted);">Someone found this wallet and scanned the QR code</p>
+            </div>
+
+            <div class="recovery-message-box" id="recovery-message-box">
+                <!-- Custom message will be inserted here -->
+            </div>
+
+            <p class="privacy-notice">
+                Your personal information is private. The owner will receive your message securely.
+            </p>
+
+            <div id="contact-form-section">
+                <button class="btn btn-primary btn-lg" id="contact-owner-btn" style="width: 100%; margin-bottom: 20px;">
+                    Contact Owner
+                </button>
+            </div>
+
+            <form id="message-form" style="display: none;">
+                <div class="form-group">
+                    <label class="form-label" for="finder-name">Your Name <span style="font-weight: 400; color: var(--text-muted);">(optional)</span></label>
+                    <input type="text" id="finder-name" class="form-control" placeholder="John Doe" maxlength="100">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="finder-contact">Contact Method <span style="font-weight: 400; color: var(--text-muted);">(optional)</span></label>
+                    <input type="text" id="finder-contact" class="form-control" placeholder="Phone, email, or preferred contact method" maxlength="200">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="finder-message">Your Message <span style="color: var(--danger);">*</span></label>
+                    <textarea id="finder-message" class="form-control" placeholder="Describe where/when you found the wallet, or any details..." required maxlength="2000"></textarea>
+                </div>
+
+                <div style="display: flex; gap: 12px;">
+                    <button type="submit" class="btn btn-primary" style="flex: 1;">Send Message</button>
+                    <button type="button" class="btn btn-secondary" id="cancel-message-btn">Cancel</button>
+                </div>
+            </form>
+
+            <div id="thank-you" style="display: none; text-align: center; padding: 20px;">
+                <div style="font-size: 3rem; margin-bottom: 16px;">✅</div>
+                <h2 style="font-size: 1.5rem; margin-bottom: 8px;">Message Sent!</h2>
+                <p style="color: var(--text-muted);">Thank you for helping. The wallet owner has been notified and will contact you soon.</p>
+            </div>
+
+            <div id="loading" style="display: none; text-align: center; padding: 40px;">
+                <div style="display: inline-block; width: 32px; height: 32px; border: 3px solid var(--border-color); border-top-color: var(--accent); border-radius: 50%; animation: spin 1s linear infinite;"></div>
+                <p style="margin-top: 16px; color: var(--text-muted);">Loading wallet information...</p>
+            </div>
+
+            <div id="error-state" style="display: none; text-align: center; padding: 40px;">
+                <div style="font-size: 3rem; margin-bottom: 16px;">⚠️</div>
+                <h2 style="font-size: 1.5rem; margin-bottom: 8px; color: var(--danger);">Wallet Not Found</h2>
+                <p style="color: var(--text-muted);">This QR code may be invalid, expired, or the wallet has been deactivated.</p>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script type="module" src="./js/recovery.js"></script>
+</body>
+</html>

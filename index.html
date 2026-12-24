@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyWalletTracker — Personal Wallet Recovery System</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <header class="landing-header">
+        <div class="logo">
+            <div class="logo-icon">🔐</div>
+            <span>MyWalletTracker</span>
+        </div>
+        <a href="./login.html" class="btn btn-primary">Access Dashboard</a>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-badge">🛡️ Personal Security Tool</div>
+            <h1 class="hero-title">Never Lose Your Wallet Again</h1>
+            <p class="hero-subtitle">
+                Attach unique QR codes to your wallets. When someone finds a lost wallet and scans the code,
+                they can securely contact you — without ever seeing your private phone number, email, or address.
+            </p>
+            <div class="hero-actions">
+                <a href="./login.html" class="btn btn-primary btn-lg">Get Started Free</a>
+                <a href="#features" class="btn btn-secondary btn-lg">Learn How It Works</a>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3 class="feature-title">Unique QR Codes</h3>
+                    <p class="feature-desc">
+                        Generate a distinct QR code for each wallet. Every code contains a unique, unguessable
+                        identifier linked only to that specific wallet.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3 class="feature-title">Private & Secure</h3>
+                    <p class="feature-desc">
+                        Your personal contact information is never exposed publicly. Finders submit a message
+                        through a secure form — you receive it privately in your dashboard.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">Track Everything</h3>
+                    <p class="feature-desc">
+                        See when and how often each wallet's QR code is scanned. View all recovery messages
+                        in one place with read/unread status.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="features-section" style="margin-top: 60px;">
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <h2 style="font-size: 2rem; font-weight: 700; margin-bottom: 24px;">How It Works</h2>
+                <div class="features-grid" style="text-align: left;">
+                    <article class="feature-card">
+                        <div class="feature-icon">1</div>
+                        <h3 class="feature-title">Create Wallets</h3>
+                        <p class="feature-desc">
+                            Add your wallets to the dashboard. Each gets a unique QR code and a custom recovery
+                            message you write.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">2</div>
+                        <h3 class="feature-title">Print & Attach</h3>
+                        <p class="feature-desc">
+                            Download QR codes as high-quality PNG images. Print them and attach to your physical
+                            wallets using stickers or tags.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">3</div>
+                        <h3 class="feature-title">Get Recovered</h3>
+                        <p class="feature-desc">
+                            If lost, the finder scans the QR code, sees your message, and contacts you through
+                            the secure form. You get notified instantly.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>MyWalletTracker — A personal wallet recovery system. Built with Supabase & Netlify.</p>
+        <p style="margin-top: 8px;">Not a commercial service. No accounts, no tracking, no ads.</p>
+    </footer>
+</body>
+</html>
